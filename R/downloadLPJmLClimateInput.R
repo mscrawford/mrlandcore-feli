@@ -1,4 +1,4 @@
-#' @title downloadLPJmLClimateInput_new
+#' @title downloadLPJmLClimateInput
 #' @description Download GCM climate input used for LPJmL runs
 #'
 #' @param subtype Switch between different inputs (e.g. "ISIMIP3b:IPSL-CM6A-LR:historical:1850-2014:temperature")
@@ -9,10 +9,10 @@
 #' @author Marcos Alves, Kristine Karstens
 #' @examples
 #' \dontrun{
-#' readSource("LPJmLClimateInput_new", convert = "onlycorrect")
+#' readSource("LPJmLClimateInput", convert = "onlycorrect")
 #' }
 #'
-downloadLPJmLClimateInput_new <- function(subtype = "ISIMIP3bv2:MRI-ESM2-0:ssp370:temperature") { # nolint
+downloadLPJmLClimateInput <- function(subtype = "ISIMIP3bv2:MRI-ESM2-0:ssp370:temperature") {
 
   x <- toolSplitSubtype(subtype, list(version = NULL, climatemodel = NULL,
                                       scenario = NULL, variable = NULL))
