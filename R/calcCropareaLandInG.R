@@ -280,7 +280,7 @@ calcCropareaLandInG <- function(sectoral = "kcr", physical = TRUE, cellular = FA
 
       if (max(abs(physicalCropSum + fallow[, y, ] - physicalAreaSum)) > 5e-16) {
         stop("Sum of crops + fallow land doesn't match with total physical cropland. Max difference: ",
-	     max(abs(physicalCropSum + fallow[, y, ] - physicalAreaSum)))
+             max(abs(physicalCropSum + fallow[, y, ] - physicalAreaSum)))
       }
     }
 
