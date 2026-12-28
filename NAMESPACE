@@ -22,7 +22,6 @@ importFrom(lpjclass,
   read.LPJ_input,
   readLPJ
 )
-importFrom(dplyr,"%>%")
 importFrom(lpjmlkit,read_io)
 importFrom(luscale,groupAggregate)
 importFrom(madrat,
